@@ -13,7 +13,7 @@ Thanks for improving DeepAI Code for Android.
 
 ## Source style
 
-Every text file starts and ends with exactly one signature comment:
+Every source, script, configuration, and documentation file starts and ends with exactly one signature comment. The MIT license text stays verbatim for machine detection:
 
 ```text
 // Mad By Jamal • Asynctric

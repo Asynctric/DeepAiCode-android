@@ -6,7 +6,7 @@ signature="Mad By Jamal • Asynctric"
 files="$(find . -type f \( \
   -name '*.kt' -o -name '*.kts' -o -name '*.xml' -o -name '*.md' -o \
   -name '*.yml' -o -name '*.yaml' -o -name '*.sh' -o -name '*.mjs' -o \
-  -name '*.js' -o -name '*.properties' -o -name 'LICENSE' -o -name '.gitignore' \
+  -name '*.js' -o -name '*.properties' -o -name '.gitignore' \
   \) -not -path './.git/*' -not -path './.gradle/*' -not -path './build/*' \
   -not -path './app/build/*' -not -path './app/src/main/assets/runtime/*' \
   -not -path './.cache/*' -not -path './tmp/*' | sort)"
