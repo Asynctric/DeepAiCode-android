@@ -38,7 +38,7 @@
 | Package | Link | Notes |
 | --- | --- | --- |
 | Latest signed APK | [DeepAICode-Android-latest.apk](https://github.com/Asynctric/DeepAiCode-android/releases/latest/download/DeepAICode-Android-latest.apk) | Always points at the newest release |
-| Version 1.0.0 APK | [DeepAICode-Android-1.0.0.apk](https://github.com/Asynctric/DeepAiCode-android/releases/download/v1.0.0/DeepAICode-Android-1.0.0.apk) | Reproducible, signed release |
+| Version 1.0.0 APK | [DeepAICode-Android-1.0.0.apk](https://github.com/Asynctric/DeepAiCode-android/releases/download/v1.0.0/DeepAICode-Android-1.0.0.apk) | Signed 1.0.0 release |
 | Source archive | [main.zip](https://github.com/Asynctric/DeepAiCode-android/archive/refs/heads/main.zip) · [main.tar.gz](https://github.com/Asynctric/DeepAiCode-android/archive/refs/heads/main.tar.gz) | Full source, MIT |
 | Git clone | `git clone https://github.com/Asynctric/DeepAiCode-android.git` | Build it yourself |
 
