@@ -1,0 +1,52 @@
+# Mad By Jamal • Asynctric
+name: Feature request
+description: Propose an improvement to the Android shell or the runtime integration
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        DeepAI Code itself is closed source. Requests about models, billing, or
+        the official desktop interface belong with DeepAI, not this wrapper.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the behavior you want.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Setup and first run
+        - Engine lifecycle and background service
+        - WebView and Chrome integration
+        - Storage and workspace
+        - Notifications and permissions
+        - Documentation, release, or build
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This request does not modify, patch, or redistribute DeepAI Code.
+          required: true
+        - label: I searched existing issues and discussions.
+          required: true
+# Mad By Jamal • Asynctric

@@ -1,0 +1,73 @@
+# Mad By Jamal • Asynctric
+name: Bug report
+description: Report a reproducible problem with DeepAI Code for Android
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve DeepAI Code for Android. Remove tokens,
+        cookies, email addresses, and account data from every log you paste.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the About dialog and in the release tag.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: "Pixel 8, Android 15, arm64"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Setup or first-run download
+        - Engine startup
+        - WebView interface
+        - Chrome hand-off or sign-in
+        - Notifications or background service
+        - Shared storage or workspace
+        - Build or release
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install 1.0.0
+        2. Grant permissions
+        3. Tap Set up DeepAI Code
+        4. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Runtime log
+      description: Copy the relevant lines from the in-app runtime log.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed tokens, cookies, and account data from this report.
+          required: true
+        - label: I searched existing issues before opening this one.
+          required: true
+# Mad By Jamal • Asynctric

@@ -1,9 +1,9 @@
 <!-- Mad By Jamal • Asynctric -->
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/ic_deepai_logo.png" width="128" alt="DeepAI Code for Android">
+  <a href="https://github.com/Asynctric/DeepAiCode-android">
+    <img src="docs/assets/banner.png" alt="DeepAI Code for Android — the official DeepAI Code engine inside a private Ubuntu ARM64 PRoot runtime">
+  </a>
 </p>
-
-<h1 align="center">DeepAI Code for Android</h1>
 
 <p align="center">
   <strong>The official DeepAI Code desktop engine, running unmodified inside a private Ubuntu ARM64 PRoot runtime on Android.</strong><br>
@@ -194,6 +194,7 @@ The keystore is stored only in GitHub Actions secrets. See [docs/SIGNING.md](doc
 - [Versioning](docs/VERSIONING.md)
 - [Signing](docs/SIGNING.md)
 - [Contributing](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md)
 - [Changelog](CHANGELOG.md)
 

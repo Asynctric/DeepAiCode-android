@@ -53,6 +53,8 @@ See [docs/VERSIONING.md](docs/VERSIONING.md) for the full checklist.
 
 ## Pull requests
 
+- Follow the [code of conduct](CODE_OF_CONDUCT.md).
+- Use the issue forms for bugs and feature requests.
 - Keep changes focused and explain the user-visible effect.
 - Include the Android version and device when reporting runtime behavior.
 - Include logs from the in-app runtime log for engine failures.
