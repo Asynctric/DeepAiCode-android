@@ -1,0 +1,6 @@
+<!-- Mad By Jamal • Asynctric -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/accent_soft" />
+    <corners android:radius="999dp" />
+</shape>
+<!-- Mad By Jamal • Asynctric -->

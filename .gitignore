@@ -1,0 +1,20 @@
+# Mad By Jamal • Asynctric
+.gradle/
+build/
+.cache/
+local.properties
+.idea/
+*.iml
+app/src/main/assets/runtime/
+keystore.properties
+keystore.p12
+keystore.jks
+*.jks
+*.keystore
+*.b64
+store.pass
+signing/
+*.apk
+*.aab
+DeepAICode-Android-*.apk
+# Mad By Jamal • Asynctric

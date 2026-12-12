@@ -1,0 +1,99 @@
+<!-- Mad By Jamal • Asynctric -->
+<resources>
+    <string name="app_name">DeepAI Code</string>
+    <string name="brand_short">Asynctric</string>
+    <string name="brand_edition">Asynctric Edition</string>
+    <string name="brand_credit">by Asynctric · Developed by Mellouki Jamal</string>
+    <string name="brand_footer">Asynctric · DeepAI Code for Android</string>
+
+    <string name="notif_channel">DeepAI Code engine</string>
+    <string name="notif_channel_desc">Keeps the local PRoot engine running in the background</string>
+    <string name="notif_running">DeepAI Code engine</string>
+    <string name="notif_engine_text">Local engine on 127.0.0.1:%1$d · Asynctric</string>
+    <string name="notif_starting_text">Starting the PRoot engine…</string>
+    <string name="notif_stopped_text">Engine stopped.</string>
+    <string name="notif_open">Open</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_auth_channel">DeepAI sign-in</string>
+    <string name="notif_auth_channel_desc">Reminds you to return after signing in with Chrome</string>
+    <string name="notif_auth_title">Finish signing in to DeepAI</string>
+    <string name="notif_auth_text">Complete the sign-in in Chrome, then return to DeepAI Code.</string>
+    <string name="notif_permission">Allow notifications so the engine can stay alive in the background.</string>
+
+    <string name="setup_title">DeepAI Code for Android</string>
+    <string name="setup_subtitle">The official DeepAI Code desktop engine, integrated with Android through a private PRoot Linux runtime.</string>
+    <string name="setup_tagline">Your DeepAI account. Your models. The official engine, running unmodified inside a private Ubuntu ARM64 sandbox on this phone.</string>
+    <string name="setup_note">Downloads the official DeepAI Code 0.3.59 release from DeepAI, verifies it, and runs it unchanged. Nothing is patched. You sign in with your own DeepAI account for billing.</string>
+    <string name="setup_storage_note">About 3 GB during setup and about 1.5 GB afterwards.</string>
+    <string name="setup_start">Set up DeepAI Code</string>
+    <string name="setup_import">I already have the AppImage</string>
+    <string name="setup_files_access">Grant shared storage access</string>
+    <string name="setup_logs">Show runtime log</string>
+    <string name="setup_logs_hide">Hide runtime log</string>
+    <string name="setup_retry">Retry setup</string>
+    <string name="setup_ok">Continue</string>
+    <string name="setup_error_title">Setup needs attention</string>
+    <string name="setup_done">Starting DeepAI Code…</string>
+    <string name="starting_server">Starting the local engine…</string>
+    <string name="server_error">The local engine stopped.</string>
+    <string name="restart_server">Restart engine</string>
+    <string name="open_in_browser">Open in Chrome</string>
+    <string name="import_invalid">That file does not look like a valid DeepAI Code AppImage.</string>
+
+    <string name="setup_card_status">Engine status</string>
+    <string name="setup_card_runtime">What runs on this phone</string>
+    <string name="setup_card_permissions">Android permissions</string>
+    <string name="setup_runtime_line1">Official DeepAI Code 0.3.59 · Ubuntu 24.04 ARM64</string>
+    <string name="setup_runtime_line2">Node.js 24 + PRoot sandbox, private to this app</string>
+    <string name="setup_runtime_line3">Android bridge: /storage/emulated/0/Asynctric/DeepAI</string>
+    <string name="setup_private_path">Private data: %1$s</string>
+    <string name="setup_step">Step %1$d of %2$d</string>
+    <string name="setup_step_runtime">Installing the Linux runtime</string>
+    <string name="setup_step_release">Downloading the official release</string>
+    <string name="setup_step_extract">Extracting DeepAI Code</string>
+    <string name="setup_step_tools">Installing Android tools</string>
+    <string name="setup_step_engine">Starting the local engine</string>
+    <string name="setup_shared_on">Shared storage is connected</string>
+    <string name="setup_shared_off">Using the private workspace</string>
+
+    <string name="perm_title">Permissions</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Keeps the engine notification visible and the service alive.</string>
+    <string name="perm_storage">Shared storage</string>
+    <string name="perm_storage_desc">Lets the agent open and edit projects in /storage/emulated/0.</string>
+    <string name="perm_battery">Battery optimization</string>
+    <string name="perm_battery_desc">Exempts long agent runs from Doze and background limits.</string>
+    <string name="perm_grant">Grant</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_denied">Denied</string>
+    <string name="perm_needs_action">Needs action</string>
+
+    <string name="menu_reload">Reload</string>
+    <string name="menu_chrome">Open in Chrome</string>
+    <string name="menu_desktop">Desktop mode</string>
+    <string name="menu_desktop_on">Desktop mode: on</string>
+    <string name="menu_desktop_off">Desktop mode: off</string>
+    <string name="menu_restart">Restart engine</string>
+    <string name="menu_stop">Stop engine</string>
+    <string name="menu_about">About Asynctric</string>
+
+    <string name="about_title">About DeepAI Code</string>
+    <string name="about_body">DeepAI Code for Android\nVersion %1$s · Asynctric Edition\n\nRuns the official DeepAI Code desktop release unmodified inside a private Ubuntu ARM64 PRoot container. Your DeepAI account, billing, and models stay with DeepAI.\n\nDeveloped by Mellouki Jamal for Asynctric.\n\nThis app is not affiliated with or endorsed by DeepAI. DeepAI Code and its icon belong to their respective owner.</string>
+    <string name="about_ok">Close</string>
+
+    <string name="chrome_preparing">Creating a secure Chrome pairing link…</string>
+    <string name="chrome_opened">Opened the paired app in Chrome.</string>
+    <string name="chrome_failed">Could not open Chrome.</string>
+    <string name="chrome_fallback">Opened the local app in Chrome. If it asks for pairing, sign in again from the app.</string>
+    <string name="auth_returned">Returned from the browser. Use Reload if the page did not update.</string>
+    <string name="auth_refresh">Refresh</string>
+
+    <string name="download_started">Download started: %1$s</string>
+    <string name="download_failed">This download could not be started.</string>
+    <string name="download_permission">Allow storage access to save downloads.</string>
+    <string name="setup_ready_title">Ready when you are</string>
+    <string name="setup_step_count">Step %1$d of %2$d</string>
+    <string name="setup_download_progress">Downloading the official release… %1$d%%</string>
+    <string name="menu_trigger">Engine menu</string>
+</resources>
+<!-- Mad By Jamal • Asynctric -->

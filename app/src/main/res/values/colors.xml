@@ -1,0 +1,17 @@
+<!-- Mad By Jamal • Asynctric -->
+<resources>
+
+    <color name="ink">#0A0714</color>
+    <color name="icon_bg">#0D0538</color>
+    <color name="ink_soft">#110D1E</color>
+    <color name="card">#151122</color>
+    <color name="card_stroke">#26FFFFFF</color>
+    <color name="mist">#F4F0FF</color>
+    <color name="mist_dim">#A9A1C2</color>
+    <color name="accent">#7C5CFF</color>
+    <color name="accent_dark">#5B3FE0</color>
+    <color name="accent_soft">#2E7C5CFF</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="ok">#4ADE80</color>
+</resources>
+<!-- Mad By Jamal • Asynctric -->

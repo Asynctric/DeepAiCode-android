@@ -1,0 +1,99 @@
+<!-- Mad By Jamal • Asynctric -->
+<resources>
+    <string name="app_name">DeepAI Code</string>
+    <string name="brand_short">Asynctric</string>
+    <string name="brand_edition">إصدار Asynctric</string>
+    <string name="brand_credit">من Asynctric · تطوير Mellouki Jamal</string>
+    <string name="brand_footer">Asynctric · DeepAI Code لأندرويد</string>
+
+    <string name="notif_channel">محرّك DeepAI Code</string>
+    <string name="notif_channel_desc">يبقي محرّك PRoot المحلي قيد التشغيل في الخلفية</string>
+    <string name="notif_running">محرّك DeepAI Code</string>
+    <string name="notif_engine_text">المحرّك المحلي على 127.0.0.1:%1$d · Asynctric</string>
+    <string name="notif_starting_text">جارٍ تشغيل محرّك PRoot…</string>
+    <string name="notif_stopped_text">توقّف المحرّك.</string>
+    <string name="notif_open">فتح</string>
+    <string name="notif_stop">إيقاف</string>
+    <string name="notif_auth_channel">تسجيل الدخول إلى DeepAI</string>
+    <string name="notif_auth_channel_desc">يذكّرك بالعودة بعد تسجيل الدخول عبر Chrome</string>
+    <string name="notif_auth_title">أكمل تسجيل الدخول إلى DeepAI</string>
+    <string name="notif_auth_text">أكمل تسجيل الدخول في Chrome ثم ارجع إلى DeepAI Code.</string>
+    <string name="notif_permission">اسمح بالإشعارات ليبقى المحرّك يعمل في الخلفية.</string>
+
+    <string name="setup_title">DeepAI Code لأندرويد</string>
+    <string name="setup_subtitle">محرّك DeepAI Code المكتبي الرسمي، متكامل مع أندرويد عبر بيئة PRoot لينكس خاصة.</string>
+    <string name="setup_tagline">حسابك في DeepAI. نماذجك. المحرّك الرسمي يعمل دون تعديل داخل حاوية Ubuntu ARM64 خاصة على هاتفك.</string>
+    <string name="setup_note">ينزّل إصدار DeepAI Code 0.3.59 الرسمي من DeepAI، ويتحقق منه، ويشغّله دون تغيير. لا يتم ترقيع أي شيء. تسجّل الدخول بحسابك الشخصي في DeepAI للفوترة.</string>
+    <string name="setup_storage_note">يحتاج نحو 3 غيغابايت أثناء الإعداد وحوالي 1.5 غيغابايت بعده.</string>
+    <string name="setup_start">إعداد DeepAI Code</string>
+    <string name="setup_import">لدي ملف AppImage بالفعل</string>
+    <string name="setup_files_access">منح الوصول إلى التخزين المشترك</string>
+    <string name="setup_logs">إظهار سجل التشغيل</string>
+    <string name="setup_logs_hide">إخفاء سجل التشغيل</string>
+    <string name="setup_retry">إعادة المحاولة</string>
+    <string name="setup_ok">متابعة</string>
+    <string name="setup_error_title">الإعداد يحتاج إلى انتباه</string>
+    <string name="setup_done">جارٍ تشغيل DeepAI Code…</string>
+    <string name="starting_server">جارٍ تشغيل المحرّك المحلي…</string>
+    <string name="server_error">توقّف المحرّك المحلي.</string>
+    <string name="restart_server">إعادة تشغيل المحرّك</string>
+    <string name="open_in_browser">فتح في Chrome</string>
+    <string name="import_invalid">هذا الملف لا يبدو ملف AppImage صالحًا لتطبيق DeepAI Code.</string>
+
+    <string name="setup_card_status">حالة المحرّك</string>
+    <string name="setup_card_runtime">ما يعمل على هذا الهاتف</string>
+    <string name="setup_card_permissions">أذونات أندرويد</string>
+    <string name="setup_runtime_line1">DeepAI Code 0.3.59 الرسمي · Ubuntu 24.04 ARM64</string>
+    <string name="setup_runtime_line2">Node.js 24 + حاوية PRoot خاصة بهذا التطبيق</string>
+    <string name="setup_runtime_line3">جسر أندرويد: ‎/storage/emulated/0/Asynctric/DeepAI</string>
+    <string name="setup_private_path">البيانات الخاصة: %1$s</string>
+    <string name="setup_step">الخطوة %1$d من %2$d</string>
+    <string name="setup_step_runtime">تثبيت بيئة لينكس</string>
+    <string name="setup_step_release">تنزيل الإصدار الرسمي</string>
+    <string name="setup_step_extract">استخراج DeepAI Code</string>
+    <string name="setup_step_tools">تثبيت أدوات أندرويد</string>
+    <string name="setup_step_engine">تشغيل المحرّك المحلي</string>
+    <string name="setup_shared_on">التخزين المشترك متصل</string>
+    <string name="setup_shared_off">يُستخدم مساحة العمل الخاصة</string>
+
+    <string name="perm_title">الأذونات</string>
+    <string name="perm_notifications">الإشعارات</string>
+    <string name="perm_notifications_desc">تبقي إشعار المحرّك ظاهرًا والخدمة قيد التشغيل.</string>
+    <string name="perm_storage">التخزين المشترك</string>
+    <string name="perm_storage_desc">يتيح للوكيل فتح مشاريعك وتعديلها في ‎/storage/emulated/0.</string>
+    <string name="perm_battery">تحسين البطارية</string>
+    <string name="perm_battery_desc">يستثني المهام الطويلة من Doze وقيود الخلفية.</string>
+    <string name="perm_grant">منح</string>
+    <string name="perm_granted">ممنوح</string>
+    <string name="perm_denied">مرفوض</string>
+    <string name="perm_needs_action">يحتاج إجراءً</string>
+
+    <string name="menu_reload">إعادة تحميل</string>
+    <string name="menu_chrome">فتح في Chrome</string>
+    <string name="menu_desktop">وضع سطح المكتب</string>
+    <string name="menu_desktop_on">وضع سطح المكتب: مفعّل</string>
+    <string name="menu_desktop_off">وضع سطح المكتب: متوقف</string>
+    <string name="menu_restart">إعادة تشغيل المحرّك</string>
+    <string name="menu_stop">إيقاف المحرّك</string>
+    <string name="menu_about">عن Asynctric</string>
+
+    <string name="about_title">عن DeepAI Code</string>
+    <string name="about_body">DeepAI Code لأندرويد\nالإصدار %1$s · إصدار Asynctric\n\nيشغّل إصدار DeepAI Code المكتبي الرسمي دون تعديل داخل حاوية Ubuntu ARM64 خاصة بتقنية PRoot. حسابك وفوترك ونماذجك تبقى لدى DeepAI.\n\nتطوير Mellouki Jamal لصالح Asynctric.\n\nهذا التطبيق غير تابع لـ DeepAI ولا معتمد منها. DeepAI Code وأيقونته ملك لأصحابهما.</string>
+    <string name="about_ok">إغلاق</string>
+
+    <string name="chrome_preparing">جارٍ إنشاء رابط اقتران آمن لـ Chrome…</string>
+    <string name="chrome_opened">تم فتح التطبيق المقترن في Chrome.</string>
+    <string name="chrome_failed">تعذّر فتح Chrome.</string>
+    <string name="chrome_fallback">تم فتح التطبيق المحلي في Chrome. إذا طلب الاقتران، سجّل الدخول من جديد عبر التطبيق.</string>
+    <string name="auth_returned">عدت من المتصفح. استخدم إعادة التحميل إذا لم تتحدث الصفحة.</string>
+    <string name="auth_refresh">تحديث</string>
+
+    <string name="download_started">بدأ التنزيل: %1$s</string>
+    <string name="download_failed">تعذّر بدء هذا التنزيل.</string>
+    <string name="download_permission">اسمح بالوصول إلى التخزين لحفظ التنزيلات.</string>
+    <string name="setup_ready_title">جاهز عندما تريد</string>
+    <string name="setup_step_count">الخطوة %1$d من %2$d</string>
+    <string name="setup_download_progress">جارٍ تنزيل الإصدار الرسمي… %1$d%%</string>
+    <string name="menu_trigger">قائمة المحرّك</string>
+</resources>
+<!-- Mad By Jamal • Asynctric -->
