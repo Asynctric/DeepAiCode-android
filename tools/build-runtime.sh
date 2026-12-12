@@ -1,19 +1,4 @@
-#!/usr/bin/env bash
-#
-# Assembles the runtime payload that ships inside the APK:
-#
-#   app/src/main/assets/runtime/rootfs.zip          Ubuntu 24.04 arm64 + Node 24
-#   app/src/main/assets/runtime/rootfs-symlinks.tsv symlink manifest (ZIP has no links)
-#   app/src/main/assets/runtime/version.txt         payload identity
-#   app/src/main/assets/runtime/bin/proot           Termux PRoot (Android arm64)
-#   app/src/main/assets/runtime/bin/proot-loader    PRoot exec loader
-#   app/src/main/assets/runtime/bin/asar-extract.mjs
-#   app/src/main/assets/runtime/lib/*.so            PRoot host dependencies
-#
-# Everything is pinned and hash-verified. The official DeepAI Code AppImage is
-# NOT part of the payload; the app downloads it from DeepAI at first run.
-#
-# Usage: bash tools/build-runtime.sh
+# Mad By Jamal • Asynctric
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -177,3 +162,4 @@ printf '%s' "$VERSION" > "$ASSETS/version.txt"
 echo "== done: $VERSION"
 du -sh "$ASSETS" "$ASSETS/rootfs.zip"
 rm -rf "$ROOTFS"
+# Mad By Jamal • Asynctric

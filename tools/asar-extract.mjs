@@ -1,13 +1,6 @@
+// Mad By Jamal • Asynctric
 import fs from 'node:fs';
 import path from 'node:path';
-
-// Expands an Electron app.asar archive into a normal directory tree.
-//
-// Usage: node asar-extract.mjs <app.asar> <out-dir> [app.asar.unpacked]
-//
-// Files flagged "unpacked" in the ASAR header are copied from the Electron
-// app.asar.unpacked directory, exactly like Electron does at runtime. The
-// script only reads the official archive and never modifies it.
 
 const [asarPath, outDir, unpackedDir] = process.argv.slice(2);
 
@@ -76,8 +69,7 @@ function walk(node, current) {
       continue;
     }
     if (entry.link) {
-      // The official archive has no link entries; ignore them rather than
-      // creating links that could point outside the app directory.
+
       continue;
     }
     mkdirp(path.dirname(dest));
@@ -116,8 +108,6 @@ function walk(node, current) {
 walk(root, '');
 fs.closeSync(fd);
 
-// Electron does not store Unix mode bits in the archive. Restore the few
-// executables the agents need by checking the ELF magic on unpacked files.
 function restoreExecBits(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
@@ -144,7 +134,7 @@ function restoreExecBits(dir) {
       try {
         fs.chmodSync(full, 0o755);
       } catch {
-        // Read-only filesystems are fine; the launcher chmods as needed.
+
       }
     }
   }
@@ -158,3 +148,4 @@ console.log(
   `done: ${files} files (${copiedUnpacked} unpacked), ${dirs} directories, ` +
   `${(bytes / 1048576).toFixed(1)} MiB`
 );
+// Mad By Jamal • Asynctric

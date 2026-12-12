@@ -1,3 +1,4 @@
+# Mad By Jamal • Asynctric
 name: build
 
 on:
@@ -25,6 +26,22 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      - name: Verify source signatures
+        run: bash tools/check-signature.sh
+
+      - name: Verify version
+        run: bash tools/check-version.sh
+
+      - name: Require release signing secrets
+        run: |
+          set -euo pipefail
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::Missing repository secret $name. Refusing to publish an unsigned release."
+              exit 1
+            fi
+          done
 
       - uses: actions/setup-java@v4
         with:
@@ -56,29 +73,37 @@ jobs:
       - name: Assemble Ubuntu + Node + PRoot runtime
         run: bash tools/build-runtime.sh
 
-      - name: Prepare signing key
-        if: env.ANDROID_KEYSTORE_BASE64 != ''
+      - name: Prepare release signing key
         run: |
           set -euo pipefail
-          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 -d > keystore.jks
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 -d > asynctric-release.jks
           cat > keystore.properties <<EOF
-          storeFile=keystore.jks
+          storeFile=asynctric-release.jks
           storePassword=$ANDROID_KEYSTORE_PASSWORD
           keyAlias=$ANDROID_KEY_ALIAS
           keyPassword=$ANDROID_KEY_PASSWORD
-          storeType=JKS
+          storeType=PKCS12
           EOF
 
-      - name: Build release APK
+      - name: Build signed release APK
         run: gradle :app:assembleRelease --no-daemon --stacktrace
 
-      - name: Name artifact
+      - name: Verify APK signature and identity
         run: |
           set -euo pipefail
-          version="$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -1)"
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+          APKSIGNER="$SDK/build-tools/35.0.0/apksigner"
+          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee /tmp/apksigner.txt
+          grep -q "CN=Asynctric" /tmp/apksigner.txt
+
+      - name: Name artifacts
+        run: |
+          set -euo pipefail
+          version="$(sed -n 's/^VERSION_NAME=//p' version.properties | head -1 | tr -d '\r')"
           apk="app/build/outputs/apk/release/app-release.apk"
           test -f "$apk"
           cp "$apk" "DeepAICode-Android-${version}.apk"
+          cp "$apk" "DeepAICode-Android-latest.apk"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -90,5 +115,9 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: DeepAICode-Android-*.apk
+          name: DeepAI Code for Android ${{ github.ref_name }}
+          files: |
+            DeepAICode-Android-*.apk
+          fail_on_unmatched_files: true
           generate_release_notes: true
+# Mad By Jamal • Asynctric
